@@ -26,5 +26,5 @@ Primary drivers: area, location_score.
 Suitable for initial listing estimates; not final pricing.
 
 ## Files
-- `notebook.ipynb` — full walkthrough
+- `house-price-prediction.ipynb` — full walkthrough
 - `data/house_prices.csv` — synthetic dataset
